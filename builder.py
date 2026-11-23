@@ -36,6 +36,7 @@ def build():
 
     for root, dirs, files in os.walk(PAGES_DIR):
         root_dest = root # Root without PAGES_DIR, i.e. path of `files` relative to PAGES_DIR
+        root_dest = root_dest.replace("\\", "/").replace("//", "/")
         if root_dest.startswith(PAGES_DIR):
             root_dest = root_dest[len(PAGES_DIR) + 1:]
         
