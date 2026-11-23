@@ -1,8 +1,8 @@
 <!DOCTYPE html>
 <html>
     <head>
-        {% set winSizeString = "6.35 MB" %}
-        {% set webSizeString = "17 MB" %}
+        {% set winSizeString = "6.27 MB" %}
+        {% set webSizeString = "16.8 MB" %}
         {% set width = "768px" %}
         {% set height = "432px" %}
 
@@ -107,10 +107,10 @@
                 <!-- Downloads -->
                 <p>
                     <img src="/assets/games/bazooka_tower/img/header_download.png" alt="Download" /><br/>
-                    The latest version is <w-b>0.1 alpha</w-b>.<br/>
+                    The latest version is <w-b>0.2 alpha</w-b>.<br/>
 
                     <img src="/assets/ico-windows.png">
-                    Windows 64bit <a href="/assets/games/bazooka_tower/bazooka-tower-0.1-alpha-windows-x86_64.7z">Download .7z ({{ winSizeString }})</a>
+                    Windows 64bit <a href="/assets/games/bazooka_tower/bazooka-tower-0.2-alpha-windows-x86_64.7z">Download .7z ({{ winSizeString }})</a>
                     <br/>
                     <img src="/assets/ico-linux.png">
                     Linux (coming soon)
@@ -138,7 +138,7 @@
 
         {% include 'footer.html' %}
 
-        <script src="/assets/games/bazooka_tower/godot.js"></script>
+        <script src="/assets/games/bazooka_tower/Bazooka Tower.js"></script>
         <script>
             const updateProgress = (current, total) => {
                 let str = "";
@@ -154,7 +154,7 @@
                 document.getElementById("loading").style["display"] = "inherit";
 
                 const engine = new Engine({
-                    executable: "/assets/games/bazooka_tower/godot",
+                    executable: "/assets/games/bazooka_tower/Bazooka Tower",
                     canvas: document.getElementById("canvas"),
                     canvasResizePolicy: 1,
                     mainPack: '/assets/games/bazooka_tower/Bazooka Tower.pck',
