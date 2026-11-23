@@ -2,6 +2,7 @@
 <html>
     <head>
         {% include 'head.html' %}
+
         <title>Bazooka Tower Changelog - Magley</title>
 
         <style>
@@ -12,6 +13,9 @@
             td {
                 border: 1px solid black;
                 padding: 6px;
+            }
+            h3 {
+                text-align: right;
             }
         </style>
     </head>
@@ -37,15 +41,68 @@
                     </p>
 
                     <p>
-                        <h3 id="v0.2">Version 0.2</h3>
+                        <h3>Version 0.2 {% with id="v0.2"%}{% include "sec.html" %}{% endwith %}</h3>
+
+                        <p>
+                            <h4>Changes</h4>
+                            <h5>Gameplay</h5>
+                            <ul>
+                                <li>Added two new enemies - Pink Walkers and Orange Chargers:<br/>
+                                    {% with src="/assets/games/bazooka_tower/img/changelog/v0.2/new_enemies.png" %}{% include "image.html" %}{% endwith %}
+                                </li>
+                                <li>Upon completing a room, its passage opens slowly by shattering bricks one by one</li>
+                                <li>Mimicubes are solid until awoken and they shatter into chunks when killed</li>
+                                <li>Green Jumpers and Oil Barrels telegraph their attacks with new sprites</li>
+                                <li>Added save stations:<br/>
+                                    {% with src="/assets/games/bazooka_tower/img/changelog/v0.2/save_station.png" %}{% include "image.html" %}{% endwith %}
+                                </li>
+                                <li>The Flamethrower has new sound effects</li>
+                            </ul>
+                            
+                            <h5>Levels</h5>
+                            <ul>
+                                <li>Level 1-2 has been added - 9 new rooms, centered around moving platforms, two-way balancing platforms and weighted platforms:<br/>
+                                    {% with src="/assets/games/bazooka_tower/img/changelog/v0.2/platforms_1-2.png" %}{% include "image.html" %}{% endwith %}
+                                </li>
+                                <li>The shop room has a cool new design:<br/>
+                                    {% with src="/assets/games/bazooka_tower/img/changelog/v0.2/shop_room.png", props="width=60%" %}{% include "image.html" %}{% endwith %}
+                                </li>
+                                <li>Levels begin with a room where you can save your progress and refill your health</li>
+                                <li>More enemy placement variations for rooms in 1-1</li>
+                            </ul>
+                           
+                            <h5>UI</h5>
+                            <ul>
+                                <li>HUD has a new texture instead of using a solid flat color</li>
+                                <li>Shop has a new design and item descriptions have been updated</li>
+                                <li>Added a developer console (press <w-c>`</w-c> or <w-c>~</w-c> to access):<br/>
+                                    {% with src="/assets/games/bazooka_tower/img/changelog/v0.2/dev_console.png" %}{% include "image.html" %}{% endwith %}
+                                </li>
+                                <li>The title screen menu has various minor changes</li>
+                                <li>When collecting items, the feedback message is in the top-left corner now</li>
+                                <li>Added a pause menu:<br/>
+                                    {% with src="/assets/games/bazooka_tower/img/changelog/v0.2/pause_screen.png", props="width=30%" %}{% include "image.html" %}{% endwith %}
+                                </li>
+                                <li>Added a "level complete" screen:<br/>
+                                    {% with src="/assets/games/bazooka_tower/img/changelog/v0.2/level_complete.png", props="width=30%" %}{% include "image.html" %}{% endwith %}
+                                </li>
+                                <li>Transition between levels is animated</li>
+                            </ul>
+
+                            <h5>Other</h5>
+                            <ul>
+                                <li>Optimized sound effects, over 3x less space is used by sound effects now</li>
+                            </ul>
+                        </p>
 
                         <p>
                             <h4>Screenshots</h4>
-                            <a target="_blank" href="/assets/games/bazooka_tower/screenshots/0.2/screenshot1.png"><img src="/assets/games/bazooka_tower/screenshots/0.2/screenshot1.png" width="49%" /></a>
-                            <a target="_blank" href="/assets/games/bazooka_tower/screenshots/0.2/screenshot2.png"><img src="/assets/games/bazooka_tower/screenshots/0.2/screenshot2.png" width="49%" /></a>
+
+                            {% with src="/assets/games/bazooka_tower/screenshots/0.2/screenshot1.png", props="width=49%" %}{% include "image.html" %}{% endwith %}
+                            {% with src="/assets/games/bazooka_tower/screenshots/0.2/screenshot2.png", props="width=49%" %}{% include "image.html" %}{% endwith %}
                             <br/>
-                            <a target="_blank" href="/assets/games/bazooka_tower/screenshots/0.2/screenshot3.png"><img src="/assets/games/bazooka_tower/screenshots/0.2/screenshot3.png" width="49%" /></a>
-                            <a target="_blank" href="/assets/games/bazooka_tower/screenshots/0.2/screenshot4.png"><img src="/assets/games/bazooka_tower/screenshots/0.2/screenshot4.png" width="49%" /></a>
+                            {% with src="/assets/games/bazooka_tower/screenshots/0.2/screenshot3.png", props="width=49%" %}{% include "image.html" %}{% endwith %}
+                            {% with src="/assets/games/bazooka_tower/screenshots/0.2/screenshot4.png", props="width=49%" %}{% include "image.html" %}{% endwith %}
                         </p>
 
                         <p>
@@ -67,19 +124,20 @@
                     </p>
 
                     <p>
-                        <h3 id="v0.2">Version 0.1</h3>
+                        <h3>Version 0.1 {% with id="v0.1"%}{% include "sec.html" %}{% endwith %}</h3>
 
                         <p>
+                            <h4>Changes</h4>
                             The very first release of Bazooka Tower!
                         </p>
 
                         <p>
                             <h4>Screenshots</h4>
-                            <a target="_blank" href="/assets/games/bazooka_tower/screenshots/0.1/screenshot1.png"><img src="/assets/games/bazooka_tower/screenshots/0.1/screenshot1.png" width="49%" /></a>
-                            <a target="_blank" href="/assets/games/bazooka_tower/screenshots/0.1/screenshot2.png"><img src="/assets/games/bazooka_tower/screenshots/0.1/screenshot2.png" width="49%" /></a>
+                            {% with src="/assets/games/bazooka_tower/screenshots/0.1/screenshot1.png", props="width=49%" %}{% include "image.html" %}{% endwith %}
+                            {% with src="/assets/games/bazooka_tower/screenshots/0.1/screenshot2.png", props="width=49%" %}{% include "image.html" %}{% endwith %}
                             <br/>
-                            <a target="_blank" href="/assets/games/bazooka_tower/screenshots/0.1/screenshot3.png"><img src="/assets/games/bazooka_tower/screenshots/0.1/screenshot3.png" width="49%" /></a>
-                            <a target="_blank" href="/assets/games/bazooka_tower/screenshots/0.1/screenshot4.png"><img src="/assets/games/bazooka_tower/screenshots/0.1/screenshot4.png" width="49%" /></a>
+                            {% with src="/assets/games/bazooka_tower/screenshots/0.1/screenshot3.png", props="width=49%" %}{% include "image.html" %}{% endwith %}
+                            {% with src="/assets/games/bazooka_tower/screenshots/0.1/screenshot4.png", props="width=49%" %}{% include "image.html" %}{% endwith %}
                         </p>
 
                         <p>
