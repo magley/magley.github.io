@@ -41,6 +41,106 @@
                     </p>
 
                     <p>
+                        <h3>Version 0.3 {% with id="v0.3"%}{% include "sec.html" %}{% endwith %}</h3>
+
+                        <p>
+                            <h4>Changes</h4>
+
+                            <h5>UI</h5>      
+                            <ul>
+                                <li>Audio sliders can be closed using the cancel button</li>
+                                <li>You can change which button pauses the game</li>
+                                <li>Pausing respects priority of paused layers</li>
+                                <li>Settings are always saved when leaving the settings menu</li>
+                                <li>Savegame meta (total playtime) is saved when player dies</li>
+                                <li>Last play time of a save slot is updated when the slot is selected</li>
+                                <li>Save slots can be deleted</li>
+                                <li>Basic profiling during gameplay - press F1 to view</li>
+                                    {% with src="/assets/games/bazooka_tower/img/changelog/v0.3/profiler.png" %}{% include "image.html" %}{% endwith %}
+                                <li>You can change the number of particles in Settings->Video</li>
+                                <li>You can change pixel scaling in Settings->Video</li>
+                                <li>There's a loading progress when loading a level</li>
+                                <li>HUD is modular based on discovered features</li>
+                            </ul>
+
+                            <h5>Player</h5>      
+                            <ul>
+                                <li>Player won't get stuck in a wall when transitioning to a room with wider walls</li>
+                                <li>Better player jumping</li>
+                                <li>Player has new sprites when idle and when shooting</li>
+                                <li>Heartbeat tempo on 1hp is dynamic</li>
+                            </ul>
+                                
+                            <h5>Weapons</h5>
+                            <ul>
+                                <li>Plasma Blaster explosion deals damage</li>
+                                <li>Laser does not deal damage for entirety of its sprite's lifetime</li>
+                                <li>Lasers can now pass through one-way floors</li>
+                                <li>Laser explodes on every solid passthrough hit instead of just the first one</li>
+                                <li>Laser collider matches the final sprite</li>
+                                <li>Flamethrower has a new flame sprite</li>
+                                    {% with src="/assets/games/bazooka_tower/img/changelog/v0.3/flamethrower.gif" %}{% include "image.html" %}{% endwith %}
+                                <li>Flamethrower uses a polygonial collider computed on each frame</li>
+                                <li>Flamethrower sound stops when a new weapon is collected</li>
+                                <li>Projectiles stop moving on the exact frame where they hit their target</li>
+                            </ul>
+
+                            <h5>Enemies</h5>
+                            <ul>
+                                <li>Enemies can take passive fire damage</li>
+                                <li>Enemies bleed on damage and explode into pieces of meat on death</li>
+                                <li>Enemies are torn in half by lasers</li>
+                                    {% with src="/assets/games/bazooka_tower/img/changelog/v0.3/laser-gun-split.gif" %}{% include "image.html" %}{% endwith %}
+                                <li>Flames have a new sprite and emit smoke</li>
+                                <li>Flames burst into chunks on death, the chunks can set other enemies on fire</li>
+                                <li>Saw has a new sprite</li>
+                                <li>Mimicubes and level bricks can shatter into arbitrary rectangular shapes</li>
+                                <li>Orange Charger jumps to grab the player if nearby</li>
+                                <li>Oil Barrels can be laid out horizontally</li>
+                                <li>New enemies: Purple Bulleter and Waiting Saw</li>
+                                {% with src="/assets/games/bazooka_tower/img/changelog/v0.3/new-enemies.png" %}{% include "image.html" %}{% endwith %}
+                            </ul>
+
+                            <h5>Other</h5>
+                            <ul>
+                                <li>Bouncy particles behave in a more physically accurate manner</li>
+                                <li>Balance platforms behave in a more physically accurate manner</li>
+                                <li>Rooms can be flipped horizontally during level generation</li>
+                                <li>Some sounds are buffered to reduce the number of sounds played at once</li>
+                                <li>New rooms in 1-1 and 1-2</li>
+                                <li>Shop door visual and sound effects on spawn</li>
+                            </ul>
+                        </p>
+
+                        <p>
+                            <h4>Screenshots</h4>
+
+                            {% with src="/assets/games/bazooka_tower/screenshots/0.3/screenshot1.png", props="width=49%" %}{% include "image.html" %}{% endwith %}
+                            {% with src="/assets/games/bazooka_tower/screenshots/0.3/screenshot2.png", props="width=49%" %}{% include "image.html" %}{% endwith %}
+                            <br/>
+                            {% with src="/assets/games/bazooka_tower/screenshots/0.3/screenshot3.png", props="width=49%" %}{% include "image.html" %}{% endwith %}
+                            {% with src="/assets/games/bazooka_tower/screenshots/0.3/screenshot4.png", props="width=49%" %}{% include "image.html" %}{% endwith %}
+                        </p>
+
+                        <p>
+                            <h4>Download 0.3</h4>
+                            <table>
+                                <tr>
+                                    <td><img src="/assets/ico-windows.png"></td>
+                                    <td>Windows 64bit</td>
+                                    <td><a href="/assets/games/bazooka_tower/bazooka-tower-0.3-alpha-windows-x86_64.7z">Download .7z (6.28MB)</a></td>
+                                </tr>
+                                <tr>
+                                    <td><img src="/assets/ico-linux.png"></td>
+                                    <td>Linux 64bit</td>
+                                    <td>Coming soon</td>
+                                </tr>
+                            </table>
+                        </p>
+                        <hr/>
+                    </p>
+
+                    <p>
                         <h3>Version 0.2 {% with id="v0.2"%}{% include "sec.html" %}{% endwith %}</h3>
 
                         <p>
@@ -106,7 +206,7 @@
                         </p>
 
                         <p>
-                            <h4>Download</h4>
+                            <h4>Download 0.2</h4>
                             <table>
                                 <tr>
                                     <td><img src="/assets/ico-windows.png"></td>
@@ -141,7 +241,7 @@
                         </p>
 
                         <p>
-                            <h4>Download</h4>
+                            <h4>Download 0.1</h4>
                             <table>
                                 <tr>
                                     <td><img src="/assets/ico-windows.png"></td>
