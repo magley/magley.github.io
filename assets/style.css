@@ -13,6 +13,13 @@ m-head {
     border: 1px solid black;
     margin: 0.5em;
 
+    #header-logo {
+        img {
+            width: 500px;
+        }
+        background: linear-gradient(to top, #74A8FF, #598CFF);
+    }
+
     nav {
         background: linear-gradient(to right, navy, cornflowerblue);
         padding: 4px;
